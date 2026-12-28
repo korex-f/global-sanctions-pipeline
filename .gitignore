@@ -1,0 +1,27 @@
+# Data
+data/
+
+# Logs
+logs/
+
+# Venv
+.env
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+*.egg-info/
+.coverage
+.coverage.*
+
+# Caches
+*.pyc
+__pycache__
+.pytest_cache/
+.ruff_cache/
+
+# Notebooks
+notebooks/
